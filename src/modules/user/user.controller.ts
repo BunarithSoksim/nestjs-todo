@@ -1,4 +1,12 @@
-import { Get, Param, Controller, Post, Body, Patch, Delete } from '@nestjs/common';
+import {
+  Get,
+  Param,
+  Controller,
+  Post,
+  Body,
+  Patch,
+  Delete,
+} from '@nestjs/common';
 import { UserService } from './user.service';
 
 @Controller('users')
